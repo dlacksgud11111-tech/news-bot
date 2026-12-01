@@ -345,8 +345,8 @@
  "clipped": {},
  "companies_today": {},
  "day": "2026-12-01",
- "diary_asked": "2026-11-30",
- "diary_open_until": 1796065200.0,
+ "diary_asked": "2026-12-01",
+ "diary_open_until": 1796151600.0,
  "diary_saved_today": {
   "by": {
    "건설": 1
@@ -355,7 +355,7 @@
   "n": 1
  },
  "last_clip": 1791757979,
- "last_msg_poll": 1796128338,
+ "last_msg_poll": 1796128883,
  "last_weekly": 1795734000.0,
  "paused": false,
  "personal_tg_offset": 910680812,
@@ -368,7 +368,7 @@
   "7190686f88675b68": 1794467127
  },
  "stats": {
-  "last_run": "2026-12-01 21:32 KST",
+  "last_run": "2026-12-01 21:41 KST",
   "total_posted": 7
  },
  "tg_offset": 371065981,
