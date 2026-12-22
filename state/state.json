@@ -349,13 +349,14 @@
  "diary_open_until": 1797966000.0,
  "diary_saved_today": {
   "by": {
+   "기타": 1,
    "유틸리티": 2
   },
-  "day": "2026-12-02",
-  "n": 2
+  "day": "2026-12-23",
+  "n": 3
  },
  "last_clip": 1791757979,
- "last_msg_poll": 1797982458,
+ "last_msg_poll": 1797983005,
  "last_weekly": 1797548400.0,
  "paused": false,
  "personal_tg_offset": 910680812,
@@ -363,13 +364,16 @@
  "queue": [],
  "seen": {
   "33c3186f372ac14e": 1796185943,
-  "e6d69a6c6a476fad": 1796185801
+  "5ef16c24bd516070": 1797982859,
+  "923968636f4ad1a2": 1797982945,
+  "e6d69a6c6a476fad": 1796185801,
+  "ef5b93e80aed9168": 1797982901
  },
  "stats": {
-  "last_run": "2026-12-23 08:34 KST",
+  "last_run": "2026-12-23 08:43 KST",
   "total_posted": 7
  },
- "tg_offset": 371065983,
+ "tg_offset": 371065986,
  "titles": [
   [
    1789448532,
