@@ -356,7 +356,7 @@
   "n": 3
  },
  "last_clip": 1791757979,
- "last_msg_poll": 1797999709,
+ "last_msg_poll": 1798000259,
  "last_weekly": 1797548400.0,
  "paused": false,
  "personal_tg_offset": 910680812,
@@ -366,11 +366,10 @@
   "33c3186f372ac14e": 1796185943,
   "5ef16c24bd516070": 1797982859,
   "923968636f4ad1a2": 1797982945,
-  "e6d69a6c6a476fad": 1796185801,
   "ef5b93e80aed9168": 1797982901
  },
  "stats": {
-  "last_run": "2026-12-23 13:21 KST",
+  "last_run": "2026-12-23 13:30 KST",
   "total_posted": 7
  },
  "tg_offset": 371065986,
