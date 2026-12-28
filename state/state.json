@@ -345,8 +345,8 @@
  "clipped": {},
  "companies_today": {},
  "day": "2026-12-28",
- "diary_asked": "2026-12-27",
- "diary_open_until": 1798398000.0,
+ "diary_asked": "2026-12-28",
+ "diary_open_until": 1798484400.0,
  "diary_saved_today": {
   "by": {
    "기타": 1,
@@ -356,7 +356,7 @@
   "n": 3
  },
  "last_clip": 1791757979,
- "last_msg_poll": 1798461221,
+ "last_msg_poll": 1798461769,
  "last_weekly": 1798153200.0,
  "paused": false,
  "personal_tg_offset": 910680812,
@@ -368,7 +368,7 @@
   "ef5b93e80aed9168": 1797982901
  },
  "stats": {
-  "last_run": "2026-12-28 21:33 KST",
+  "last_run": "2026-12-28 21:42 KST",
   "total_posted": 7
  },
  "tg_offset": 371065986,
